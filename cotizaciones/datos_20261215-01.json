@@ -1,0 +1,58 @@
+{
+  "presupuesto": "20261215/01",
+  "fecha": "2026-12-15",
+  "cliente": "BENEVIA S.R.L. — CUIT 30-68901099-3",
+  "atencion": "D. Álvarez — L. Gaitán",
+  "ubicacion": "Predio Norlog",
+  "objeto": "Servicio de mantenimiento preventivo de seis (6) puertas seccionales industriales de dock, con relevamiento del estado de cada equipo e informe técnico.",
+
+  "sintesis": {
+    "total": "USD 490 + IVA — servicio completo para las 6 puertas",
+    "plazo": "A coordinar con planta",
+    "forma_pago": "Cheque a 30 días de fecha de factura, entregado dentro de los 7 días de emitida la factura",
+    "validez": "15 días corridos"
+  },
+
+  "items": [
+    {
+      "titulo": "MANTENIMIENTO PREVENTIVO — PUERTAS SECCIONALES DE DOCK",
+      "descripcion": "Servicio integral sobre las seis puertas seccionales de dock del predio, orientado a sostener su disponibilidad operativa y a detectar a tiempo el desgaste de componentes, antes de que deje un equipo fuera de servicio.",
+      "titulo_caracteristicas": "Tareas incluidas en el servicio",
+      "caracteristicas": [
+        "Relevamiento del estado operativo de cada puerta.",
+        "Ajuste de tensión de resortes y verificación de balanceo.",
+        "Lubricación de componentes móviles según esquema del fabricante.",
+        "Control de bisagras, ruedas, cables, guías y burletes.",
+        "Revisión de desgaste de piezas sensibles.",
+        "Ajustes, regulaciones y correcciones menores.",
+        "Limpieza integral de guías y mecanismos."
+      ],
+      "notas": [
+        "Con el relevamiento realizado durante el servicio se entrega un informe técnico con el estado de cada puerta y, en caso de corresponder, los repuestos recomendados. Su provisión e instalación se cotizan por separado para su aprobación."
+      ]
+    }
+  ],
+
+  "precios": {
+    "titulo": "VALOR DEL SERVICIO",
+    "encabezados": ["Ítem", "Descripción", "Cantidad", "Importe"],
+    "filas": [
+      ["1", "Mantenimiento preventivo de puertas seccionales de dock, con informe técnico", "6 puertas", "USD 490"]
+    ],
+    "notas": ["Valor total por el servicio completo de las seis puertas."]
+  },
+
+  "condiciones": [
+    "Precios expresados en dólares estadounidenses, convertibles a pesos al tipo de cambio vendedor del Banco de la Nación Argentina del día de emisión de la factura.",
+    "Los importes no incluyen I.V.A.",
+    "Forma de pago: cheque a 30 días de fecha de factura, entregado dentro de los 7 días de emitida la factura.",
+    "Plazo: a coordinar con planta.",
+    "Validez de la presente cotización: 15 días corridos.",
+    "Repuestos: se cotizan por separado en base al informe técnico del servicio."
+  ],
+
+  "firma": {
+    "nombre": "Daniel Azriel",
+    "cargo": "ICTUS — Servicios Industriales"
+  }
+}
